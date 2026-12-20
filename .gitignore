@@ -1,0 +1,53 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.secrets.json
+
+# Azure credentials and local configuration
+.azure/
+.azureml/
+
+# Databricks credentials and local configuration
+.databrickscfg
+.databricks/
+.databricks-connect
+
+# Raw data and generated datasets
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.delta
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Terraform state and sensitive variables
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
